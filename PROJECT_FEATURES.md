@@ -1,12 +1,6 @@
-\# Project Features
+\## T-01 - Manager Login
 
+\- Added the T-01 manager login feature documentation.
 
-
-This file contains the list of project features.
-
-
-
-Features will be added through individual
-
-feature branches.
+\- Added the user story and acceptance criteria.
 
