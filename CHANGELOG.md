@@ -18,3 +18,13 @@
 
 \- Added the user story and acceptance criteria.
 
+
+
+\## T-02 - View Dashboard
+
+
+
+\- Added the T-02 dashboard feature documentation.
+
+\- Added the user story and acceptance criteria.
+
