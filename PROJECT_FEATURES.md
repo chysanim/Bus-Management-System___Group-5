@@ -4,3 +4,11 @@
 
 \- Added the user story and acceptance criteria.
 
+
+
+\## T-02: View Dashboard
+
+\- Allows managers to view the dashboard.
+
+\- Provides an overview of transportation activities.
+
