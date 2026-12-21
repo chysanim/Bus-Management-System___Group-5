@@ -28,6 +28,7 @@
 
 \- Added the user story and acceptance criteria.
 
+
 ## A-01 - Admin Login
 
 - Added the A-01 admin login feature documentation.
@@ -37,11 +38,6 @@
 
 - Added the A-02 add new students feature documentation.
 - Added the user story and acceptance criteria.
-
-## Admin tasks aligned with Trello
-
-- Reworded A-01 and A-02 to match the Trello board.
-- Removed A-03, A-04 and A-05, which are not assigned on the Trello board.
 
 ## P-01 - Staff Login
 - Added the P-01 login user story and acceptance criteria.
