@@ -33,3 +33,8 @@
 
 - Added the A-01 admin login feature documentation.
 - Added the user story and acceptance criteria.
+
+## A-02 - Add New Students
+
+- Added the A-02 add new students feature documentation.
+- Added the user story and acceptance criteria.
