@@ -19,3 +19,4 @@
 ## A-02: Add New Students
 
 - New student information is saved.
+- T-01: Staff login using valid username and password.
