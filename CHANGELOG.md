@@ -33,22 +33,12 @@
 - Added the A-01 admin login feature documentation.
 - Added the user story and acceptance criteria.
 
-## A-02 - Admin Overview
+## A-02 - Add New Students
 
-- Added the A-02 admin overview feature documentation.
+- Added the A-02 add new students feature documentation.
 - Added the user story and acceptance criteria.
 
-## A-03 - Manage Students
+## Admin tasks aligned with Trello
 
-- Added the A-03 manage students feature documentation.
-- Added the user story and acceptance criteria.
-
-## A-04 - Manage Drivers
-
-- Added the A-04 manage drivers feature documentation.
-- Added the user story and acceptance criteria.
-
-## A-05 - Manage Routes
-
-- Added the A-05 manage routes feature documentation.
-- Added the user story and acceptance criteria.
+- Reworded A-01 and A-02 to match the Trello board.
+- Removed A-03, A-04 and A-05, which are not assigned on the Trello board.
