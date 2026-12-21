@@ -1,0 +1,10 @@
+P-01: Login with username and password
+
+User Story
+As a Staff member, I want to login with my username and password so that I can securely access my account.
+
+Acceptance Criteria
+1. The system should allow staff to enter a username and password.
+2. The system should verify the entered credentials.
+3. The staff member should be redirected to their account after successful login.
+4. The system should display an error message for invalid credentials.

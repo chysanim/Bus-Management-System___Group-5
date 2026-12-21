@@ -38,3 +38,9 @@
 
 - Added the A-02 add new students feature documentation.
 - Added the user story and acceptance criteria.
+
+## P-01 - Staff Login
+- Added the P-01 login user story and acceptance criteria.
+
+## P-02 - View Assigned Route
+- Added the P-02 user story and acceptance criteria.
