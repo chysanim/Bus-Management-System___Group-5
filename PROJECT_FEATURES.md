@@ -25,3 +25,10 @@
 - Admin can view today’s departures with their status (on time, delayed, scheduled).
 - Admin can see the latest reported delay.
 - Admin can open student, driver and route records from the overview.
+
+## A-03: Manage Students
+
+- Admin can add a new student with name, student ID, contact number, pickup point and route.
+- Admin can update a student’s pickup details and assigned route.
+- Admin can remove inactive student records.
+- Admin can view the student directory with eligibility status.

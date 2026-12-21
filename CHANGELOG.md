@@ -37,3 +37,8 @@
 
 - Added the A-02 admin overview feature documentation.
 - Added the user story and acceptance criteria.
+
+## A-03 - Manage Students
+
+- Added the A-03 manage students feature documentation.
+- Added the user story and acceptance criteria.
