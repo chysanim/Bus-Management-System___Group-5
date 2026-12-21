@@ -1,0 +1,15 @@
+Task ID: A-02
+Feature: Admin Overview
+
+User Story:
+As an Admin, I want to view a transportation overview so that I can monitor students, buses, drivers and daily departures in one place.
+
+Acceptance Criteria:
+1. Admin can view the total number of registered students, fleet buses and registered drivers.
+2. Admin can view today’s departures with their status (on time, delayed, scheduled).
+3. Admin can see the latest reported delay.
+4. Admin can open student, driver and route records from the overview.
+
+UI Design:
+Figma frame "Admin · Overview" (Admin purple theme)
+https://www.figma.com/design/moPVpVF5EpDsqtluVhpmHY/AIUB-Bus-Management-System
