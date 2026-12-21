@@ -16,3 +16,7 @@
 ## A-01: Admin Login
 
 - Admin can log in successfully.
+
+## A-02: Add New Students
+
+- New student information is saved.

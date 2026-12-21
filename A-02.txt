@@ -1,0 +1,12 @@
+Task ID: A-02
+Feature: Add New Students
+
+User Story:
+As an Admin, I want to add new students so that I can register students.
+
+Acceptance Criteria:
+1. New student information is saved.
+
+UI Design:
+Figma frame "Admin · Students" - "Add student" form (Admin purple theme)
+https://www.figma.com/design/moPVpVF5EpDsqtluVhpmHY/AIUB-Bus-Management-System?node-id=56-11
