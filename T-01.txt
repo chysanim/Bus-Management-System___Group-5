@@ -12,3 +12,4 @@ So that I can access management features.
 Acceptance Criteria:
 
 1. Manager can log in successfully.
+Staff Login: Staff can log in using a valid username and password.
