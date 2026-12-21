@@ -18,3 +18,10 @@
 - Admin can enter a valid password.
 - Admin can log in successfully with valid credentials.
 - Invalid credentials should not allow access to the admin workspace.
+
+## A-02: Admin Overview
+
+- Admin can view the total number of registered students, fleet buses and registered drivers.
+- Admin can view today’s departures with their status (on time, delayed, scheduled).
+- Admin can see the latest reported delay.
+- Admin can open student, driver and route records from the overview.

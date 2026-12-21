@@ -32,3 +32,8 @@
 
 - Added the A-01 admin login feature documentation.
 - Added the user story and acceptance criteria.
+
+## A-02 - Admin Overview
+
+- Added the A-02 admin overview feature documentation.
+- Added the user story and acceptance criteria.
