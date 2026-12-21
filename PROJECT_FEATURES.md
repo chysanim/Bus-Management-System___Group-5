@@ -19,3 +19,9 @@
 ## A-02: Add New Students
 
 - New student information is saved.
+
+## P-01: Staff Login
+- Staff can log in with username and password.
+
+## P-02: View My Assigned Route
+- Staff can view their assigned route.
