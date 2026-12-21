@@ -1,0 +1,15 @@
+Task ID: A-01
+Feature: Admin Login
+
+User Story:
+As an Admin, I want to log in with a valid username and password so that I can securely access the admin workspace.
+
+Acceptance Criteria:
+1. Admin can enter a valid username.
+2. Admin can enter a valid password.
+3. Admin can log in successfully with valid credentials.
+4. Invalid credentials should not allow access to the admin workspace.
+
+UI Design:
+Figma frame "Access · Sign in" (Admin purple theme)
+https://www.figma.com/design/moPVpVF5EpDsqtluVhpmHY/AIUB-Bus-Management-System

@@ -12,3 +12,9 @@
 
 \- Provides an overview of transportation activities.
 
+## A-01: Admin Login
+
+- Admin can enter a valid username.
+- Admin can enter a valid password.
+- Admin can log in successfully with valid credentials.
+- Invalid credentials should not allow access to the admin workspace.
