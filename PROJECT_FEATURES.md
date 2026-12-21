@@ -32,3 +32,9 @@
 - Admin can update a student’s pickup details and assigned route.
 - Admin can remove inactive student records.
 - Admin can view the student directory with eligibility status.
+
+## A-04: Manage Drivers
+
+- Admin can register a new driver with name, contact number and licence number.
+- Admin can update or remove a driver record.
+- Admin can view each driver’s assigned bus and status.

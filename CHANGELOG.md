@@ -42,3 +42,8 @@
 
 - Added the A-03 manage students feature documentation.
 - Added the user story and acceptance criteria.
+
+## A-04 - Manage Drivers
+
+- Added the A-04 manage drivers feature documentation.
+- Added the user story and acceptance criteria.
