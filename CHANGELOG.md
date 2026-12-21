@@ -47,3 +47,8 @@
 
 - Added the A-04 manage drivers feature documentation.
 - Added the user story and acceptance criteria.
+
+## A-05 - Manage Routes
+
+- Added the A-05 manage routes feature documentation.
+- Added the user story and acceptance criteria.

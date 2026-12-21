@@ -38,3 +38,10 @@
 - Admin can register a new driver with name, contact number and licence number.
 - Admin can update or remove a driver record.
 - Admin can view each driver’s assigned bus and status.
+
+## A-05: Manage Routes
+
+- Admin can add a new route with origin and destination.
+- Admin can add, edit and reorder the stops on a route.
+- Admin can update or remove an existing route.
+- Admin can view all routes with their number of stops and status.
