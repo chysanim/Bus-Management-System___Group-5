@@ -1,0 +1,12 @@
+Task ID: A-01
+Feature: Admin Login
+
+User Story:
+As an Admin, I want to log in with a valid username and password so that I can manage the transportation system.
+
+Acceptance Criteria:
+1. Admin can log in successfully.
+
+UI Design:
+Figma frame "Access · Sign in" (Admin purple theme)
+https://www.figma.com/design/moPVpVF5EpDsqtluVhpmHY/AIUB-Bus-Management-System?node-id=56-2
